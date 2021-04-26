@@ -5,4 +5,7 @@
 ***
 ## About:
 ***
-숙제
+### Team:
+Front-End : hunhunseunghun(유승훈), whwnddnwhwnd(조중우)
+
+Back-end : leehojun0314(이호준), do0ogz(최시용)

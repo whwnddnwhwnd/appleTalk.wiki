@@ -1,0 +1,1 @@
+![](https://github.com/whwnddnwhwnd/appleTalk/blob/main/wiki_images/DB_schema.png)

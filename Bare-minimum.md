@@ -6,7 +6,7 @@
 4. Frineds List
 5. Find Friends(search by userId)
 6. Make Chatting Room
->  Invite Friends
+*  Invite Friends
 7. Chatting Function
 
 # Database
@@ -20,7 +20,7 @@
 3. Login
 4. Mypage
 5. Friends List
-> 1. Add Friends
+*  Add Friends
 6. Chatting List
 7. Chatting Room
  

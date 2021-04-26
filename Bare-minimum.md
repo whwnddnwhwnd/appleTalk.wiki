@@ -6,6 +6,7 @@
 4. Frineds List
 5. Find Friends(search by userId)
 6. Make Chatting Room
+6.1 Invite Friends
 7. Chatting Function
 
 # Database

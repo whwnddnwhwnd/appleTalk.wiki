@@ -1,4 +1,6 @@
-조중우 Position: Front-End
+## 조중우 
+
+Position: Front-End
 
 Stack: JavaScript, CSS, ES6, React
 
@@ -10,7 +12,9 @@ Front +
 
 
 
-최시용 Position: Back-End
+## 최시용 
+
+Position: Back-End
 
 Stack: NODE js, EXPRESS, MYSql, Sequelize
 
@@ -22,7 +26,9 @@ Back +
 
 
 
-이호준 Position: Back-End
+## 이호준
+
+Position: Back-End
 
 Stack: NODE js, EXPRESS, MYSql, Sequelize
 
@@ -34,7 +40,9 @@ Back +
 
 
 
-유승훈 Position: Front-End
+## 유승훈 
+
+Position: Front-End
 
 Stack: JavaScript, CSS, ES6, React
 

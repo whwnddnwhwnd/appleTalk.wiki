@@ -1,1 +1,0 @@
-* [Home](https://github.com/whwnddnwhwnd/appleTalk/wiki)

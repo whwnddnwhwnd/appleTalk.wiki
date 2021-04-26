@@ -39,7 +39,7 @@ node version : 14. 16. 1
 
 ## Node version:
 
-# v16.14.1 lts
+* v16.14.1 lts
 
 
 ## React version:

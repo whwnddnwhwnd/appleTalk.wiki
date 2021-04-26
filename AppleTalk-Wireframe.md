@@ -1,0 +1,5 @@
+![](https://github.com/whwnddnwhwnd/appleTalk/blob/main/wiki_images/main.png)
+![](https://github.com/whwnddnwhwnd/appleTalk/blob/main/wiki_images/SignIn.png)
+![](https://github.com/whwnddnwhwnd/appleTalk/blob/main/wiki_images/chattingList.png)
+![](https://github.com/whwnddnwhwnd/appleTalk/blob/main/wiki_images/friendsList.png)
+![](https://github.com/whwnddnwhwnd/appleTalk/blob/main/wiki_images/room.png)

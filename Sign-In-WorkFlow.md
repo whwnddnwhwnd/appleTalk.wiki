@@ -1,1 +1,1 @@
-![](https://github.com/whwnddnwhwnd/appleTalk/blob/main/wiki_iamges/Sign%20In%20WorkFlow.png)
+![](https://github.com/whwnddnwhwnd/appleTalk/wiki/Sign-In-WorkFlow)

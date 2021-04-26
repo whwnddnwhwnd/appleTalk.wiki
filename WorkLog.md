@@ -8,6 +8,8 @@ Basic +
 
 Front +
 
+
+
 최시용 Position: Back-End
 
 Stack: NODE js, EXPRESS, MYSql, Sequelize
@@ -18,6 +20,8 @@ Basic +
 
 Back +
 
+
+
 이호준 Position: Back-End
 
 Stack: NODE js, EXPRESS, MYSql, Sequelize
@@ -27,6 +31,8 @@ Contributions
 Basic +
 
 Back +
+
+
 
 유승훈 Position: Front-End
 

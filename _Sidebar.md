@@ -1,6 +1,7 @@
 # Home
 * [프로젝트 소개](https://github.com/whwnddnwhwnd/appleTalk/wiki)
 # Team
+* [Worklog](https://github.com/whwnddnwhwnd/appleTalk/wiki/WorkLog)
 * [Team rules](https://github.com/whwnddnwhwnd/appleTalk/wiki/Position)
 # 기획
 * [Requirements](https://github.com/whwnddnwhwnd/appleTalk/wiki/Bare-minimum)

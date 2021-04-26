@@ -1,1 +1,6 @@
-Welcome to the appleTalk wiki!
+# 프로젝트 소개:
+***
+## Logo:
+***
+## About:
+***

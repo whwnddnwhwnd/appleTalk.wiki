@@ -1,1 +1,0 @@
-![](https://github.com/whwnddnwhwnd/appleTalk/wiki/Sign-In-WorkFlow)

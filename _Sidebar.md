@@ -4,6 +4,7 @@
 * [Worklog](https://github.com/whwnddnwhwnd/appleTalk/wiki/WorkLog)
 * [Team rules](https://github.com/whwnddnwhwnd/appleTalk/wiki/Team-Rule)
 # 기획
+* [Advanced](https://github.com/whwnddnwhwnd/appleTalk/wiki/Advanced)
 * [Requirements](https://github.com/whwnddnwhwnd/appleTalk/wiki/Bare-minimum)
 * [Nightmare](https://github.com/whwnddnwhwnd/appleTalk/wiki/Nightmare)
 * [Database Schema](https://github.com/whwnddnwhwnd/appleTalk/wiki/Database-Schema)

@@ -18,6 +18,24 @@ node version : 14. 16. 1
 * edit: readme
 
 ## Issue 형식
+* [title]/body
+* Issue Card
+### ISSUE
+- Group: 'client','server'
+- Type: 'bug','function','delete'
+- Detail: fix actions from client React
+
+### TODO
+1.[]Job1
+2.[]Job2
+3.[]Job3
+
+### Estimated Time
+- Pick One
+* '0.5h'
+* '0.5h'
+* '0.5h'
+* '0.5h'
 
 ##  branch 이름 형식 -
 * feat / login

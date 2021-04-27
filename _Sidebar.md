@@ -2,7 +2,7 @@
 * [프로젝트 소개](https://github.com/whwnddnwhwnd/appleTalk/wiki)
 # Team
 * [Worklog](https://github.com/whwnddnwhwnd/appleTalk/wiki/WorkLog)
-* [Team rules](https://github.com/whwnddnwhwnd/appleTalk/wiki/Position)
+* [Team rules](https://github.com/whwnddnwhwnd/appleTalk/wiki/Team-Rule)
 # 기획
 * [Requirements](https://github.com/whwnddnwhwnd/appleTalk/wiki/Bare-minimum)
 * [Nightmare](https://github.com/whwnddnwhwnd/appleTalk/wiki/Nightmare)

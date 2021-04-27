@@ -33,9 +33,17 @@ node version : 14. 16. 1
 ### Estimated Time
 - Pick One
 * '0.5h'
-* '0.5h'
-* '0.5h'
-* '0.5h'
+* '1.0h'
+* '1.5h'
+* '2.0h'
+* '2.5h'
+* '3.0h'
+
+### Labels
+- Estimated time = `E: 1h`
+- Group = `client`,`server`
+- Sprint = `Sprint_NUMBER_`
+- Urgency = `High`,`Middle`,`Low`
 
 ##  branch 이름 형식 -
 * feat / login

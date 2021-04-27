@@ -6,7 +6,7 @@ developed by AppleJuice
 
 npm version : 7. 11. 1
 
-node version : 14. 16. 1
+node version : 15. 9. 0
 
 ## PR 형식
 
@@ -65,7 +65,7 @@ node version : 14. 16. 1
 
 ## Node version:
 
-* v16.14.1 lts
+* v15. 9. 0
 
 
 ## React version:

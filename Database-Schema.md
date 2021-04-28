@@ -1,1 +1,1 @@
-![](wiki_images/db schema Diagram.jpg)
+![](https://github.com/whwnddnwhwnd/appleTalk/blob/7055725b3bebbc9c5e0a1fddc054bb197fdf042d/wiki_images/db%20schema%20Diagram.jpg)

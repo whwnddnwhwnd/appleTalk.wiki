@@ -8,9 +8,9 @@
 * [Requirements](https://github.com/whwnddnwhwnd/appleTalk/wiki/Bare-minimum)
 * [Nightmare](https://github.com/whwnddnwhwnd/appleTalk/wiki/Nightmare)
 * [Database Schema](https://github.com/whwnddnwhwnd/appleTalk/wiki/Database-Schema)
-* [Wire Frame](https://github.com/whwnddnwhwnd/appleTalk/wiki/AppleTalk-Wireframe)
+* [UI Design](https://github.com/whwnddnwhwnd/appleTalk/wiki/AppleTalk-Wireframe)
 * [API docs](https://github.com/whwnddnwhwnd/appleTalk/wiki/API-docs)
-* [ProtoType](https://github.com/whwnddnwhwnd/appleTalk/wiki/ProtoType)
+* [WireFrame](https://github.com/whwnddnwhwnd/appleTalk/wiki/ProtoType)
 * [WorkFlow](https://github.com/whwnddnwhwnd/appleTalk/wiki/WorkFlow)
 # References
 * [References](https://github.com/whwnddnwhwnd/appleTalk/wiki/References)

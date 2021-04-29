@@ -1,1 +1,1 @@
-[https://app.gitbook.com/@whwnddnwhwnd/s/appletalk/](https://app.gitbook.com/@whwnddnwhwnd/s/appletalk/)
+[https://app.gitbook.com/@applejuice/s/appletalk/](https://app.gitbook.com/@applejuice/s/appletalk/)
